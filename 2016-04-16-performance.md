@@ -15,5 +15,5 @@ This page summarizes the performance of the <code>2016-04-16</code> release.
 <tr><td><code>2016-04-16-128</code><td>128</td><td>95.95%</td><td>44.66%</td></tr>
 <tr><td><code>2016-04-16-64</code><td>64</td><td>95.18%</td><td>38.12%</td></tr>
 <tr><td><code>2016-04-16-32</code><td>32</td><td>%</td><td>%</td></tr>
-<tr><td><code>2016-04-16-16</code><td>16</td><td>%</td><td>%</td></tr>
+<tr><td><code>2016-04-16-16</code><td>16</td><td>82.36%</td><td>5.24%</td></tr>
 </table>
